@@ -1,0 +1,20 @@
+.popper {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background-color: #ff7f0e;
+    border-radius: 50%;
+    animation: burst 1.0s ease-out forwards infinite;
+  }
+  
+  @keyframes burst {
+    0% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(5);
+      opacity: 0;
+    }
+  }
+  
